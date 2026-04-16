@@ -1,23 +1,23 @@
-# ✅ Initialization Fixed - Updated Progress
+ Initialization Fixed - Updated Progress
 
-## Current Status: [Backend Running | Need Valid API Key]
-✅ Frontend code valid (Vite + React 19 + TS)
-✅ Backend code valid (Express + LangChain + Gemini)
-✅ Frontend deps installed (node_modules present)
-✅ Backend .env created (add valid GOOGLE_API_KEY)
-❌ Servers not running
-❌ No setup instructions in README
+Current Status: [Backend Running | Need Valid API Key]
+Frontend code valid (Vite + React 19 + TS)
+Backend code valid (Express + LangChain + Gemini)
+Frontend deps installed (node_modules present)
+Backend .env created (add valid GOOGLE_API_KEY)
+Servers not running
+No setup instructions in README
 
-## Step-by-Step Fix Plan
+ Step-by-Step Fix Plan
 
-### 1. ✅ Create Backend .env
+### 1. Create Backend .env
 Create `text-coach/backend/.env`:
 ```
 GOOGLE_API_KEY=
 ```
 **Get free API key:** https://aistudio.google.com/app/apikey
 
-### 2. ✅ Install Backend Dependencies (already up-to-date)
+### 2. Install Backend Dependencies (already up-to-date)
 ```bash
 cd text-coach/backend
 npm install
@@ -45,10 +45,10 @@ npm run dev
 ## Terminal Commands (Copy-Paste Ready)
 ```
 # Terminal 1 - Backend
-cd "c:/Users/91799/OneDrive/Desktop/my files/H/MY PROJECTS/Conversational_tone/AI_conversational_tone/text-coach/backend" && npm install && npm run dev
+cd "c:/.../H/MY PROJECTS/Conversational_tone/AI_conversational_tone/text-coach/backend" && npm install && npm run dev
 
 # Terminal 2 - Frontend  
-cd "c:/Users/91799/OneDrive/Desktop/my files/H/MY PROJECTS/Conversational_tone/AI_conversational_tone/text-coach/frontend" && npm run dev
+cd "c:/.../H/MY PROJECTS/Conversational_tone/AI_conversational_tone/text-coach/frontend" && npm run dev
 ```
 
 ## Common Errors & Fixes
@@ -59,5 +59,3 @@ cd "c:/Users/91799/OneDrive/Desktop/my files/H/MY PROJECTS/Conversational_tone/A
 
 ## Progress Tracking
 Update checkboxes as completed. After Step 5, website runs perfectly!
-
-*Created by BLACKBOXAI - All code reviewed & validated.*
