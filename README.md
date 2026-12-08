@@ -1,5 +1,7 @@
 # AI Conversational Interview Coach (Text-to-Text Version)
 
+Run the documented text-to-text app from `text-coach/backend` and `text-coach/frontend`. The top-level `backend/` and `frontend/` folders are not used by these instructions. Copy [`text-coach/backend/.env.example`](text-coach/backend/.env.example) to `text-coach/backend/.env` before starting the API.
+
 ## Project Abstract
 
 This project presents an AI-powered conversational interview platform designed to simulate real-world interview experiences across multiple rounds such as technical, managerial, and HR interviews. The system allows users to select interview domains, roles, and interaction tones (e.g., HR, Manager, Recruiter), enabling personalized and structured interview preparation.
